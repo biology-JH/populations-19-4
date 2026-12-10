@@ -7,7 +7,7 @@
     <meta name="description" content="An interactive Cambridge IGCSE Biology 0610 lesson on populations, communities, ecosystems, population growth factors and the sigmoid curve. Core 19.4.1–6 and Extended (Supplement) 19.4.7." />
     <title>Populations | Biology 19.4</title>
     <link rel="icon" href="/logo.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/src/styles.css?v=20261210b" />
+    <link rel="stylesheet" href="/src/styles.css?v=20261210c" />
   </head>
   <body>
     <header class="hero" id="top">
@@ -451,17 +451,17 @@
           <div class="pulse-heading">
             <p class="section-kicker">INTERACTIVE SIMULATION · EXTENDED 19.4.4 &amp; 19.4.7</p>
             <h3 id="pulse-title">Predator–Prey Pulse</h3>
-            <p>Run a savanna food chain. Gazelles eat grass; lions hunt gazelles. Change rainfall, hunting pressure and disease, then watch one population chase the other.</p>
+            <p>Run a savanna food chain. Watch gazelles graze and scatter, lions stalk the herd, and the grass and waterhole respond to rainfall. Change hunting pressure and disease, then watch one population chase the other.</p>
           </div>
           <div class="pulse-grid">
             <div class="pulse-scene-wrap">
-              <canvas id="pulse-canvas" width="720" height="430" aria-label="Animated savanna scene with gazelles, lions, grass and acacia trees"></canvas>
+              <canvas id="pulse-canvas" width="720" height="430" aria-label="Animated savanna food chain with gazelles grazing and fleeing, lions stalking, acacia trees, grass and a waterhole"></canvas>
               <div class="pulse-overlay">
                 <span class="pulse-chip prey">Gazelles <strong id="pulse-prey">180</strong></span>
                 <span class="pulse-chip predator">Lions <strong id="pulse-lion">14</strong></span>
                 <span class="pulse-chip time" id="pulse-time">Year 0</span>
               </div>
-              <p class="pulse-caption">Each gazelle icon ≈ 9 animals · each lion icon ≈ 4 lions</p>
+              <p class="pulse-caption"><strong id="pulse-season">Wet season</strong><span class="pulse-scale-full">Each gazelle icon ≈ 9 animals · each lion icon ≈ 4 lions</span><span class="pulse-scale-short">1 icon ≈ 9 gazelles · 4 lions</span></p>
             </div>
             <div class="pulse-side">
               <div class="pulse-controls">
@@ -537,6 +537,6 @@
       <p class="footer-note">Photographs are local copies of web images selected for this lesson; the diagrams are adapted from the supplied 19.4 Populations teaching deck. Image credits are listed in the repository README. Built on the structure of the <a href="https://github.com/biology-JH/monohybrid_inheritance" target="_blank" rel="noreferrer">monohybrid_inheritance</a> lesson template.</p>
       <a class="back-to-top" href="#top">Back to the top ↑</a>
     </footer>
-    <script type="module" src="/src/app.js?v=20261210b"></script>
+    <script type="module" src="/src/app.js?v=20261210c"></script>
   </body>
 </html>

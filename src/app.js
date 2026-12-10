@@ -8,10 +8,10 @@ import {
   initSorting,
   initLab,
   initHeroCanvas,
-  initPulse,
   initQuiz,
   initReveals
 } from './widgets.js';
+import { initPulse } from './pulse.js';
 import { escapeHTML } from './ui.js';
 
 function renderQuestion(question, index) {
