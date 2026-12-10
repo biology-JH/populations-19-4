@@ -7,12 +7,14 @@
     <meta name="description" content="An interactive Cambridge IGCSE Biology 0610 lesson on populations, communities, ecosystems, population growth factors and the sigmoid curve. Core 19.4.1–6 and Extended (Supplement) 19.4.7." />
     <title>Populations | Biology 19.4</title>
     <link rel="icon" href="/logo.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="/src/styles.css?v=20261210a" />
+    <link rel="stylesheet" href="/src/styles.css?v=20261210b" />
   </head>
   <body>
     <header class="hero" id="top">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-wash" aria-hidden="true"></div>
       <div class="hero-copy">
-        <p class="eyebrow">BIOLOGY 19.4 · CAMBRIDGE IGCSE 0610</p>
+        <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>BIOLOGY 19.4 · CAMBRIDGE IGCSE 0610</p>
         <h1>Populations</h1>
         <p class="hero-lede">One species. One place. One moment in time. Watch the numbers rise, settle — and sometimes crash.</p>
         <div class="hero-meta">
@@ -21,35 +23,24 @@
         </div>
         <a class="hero-link" href="#starter">Start with a swarm <span aria-hidden="true">↓</span></a>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg class="hero-curve" viewBox="0 0 620 430" preserveAspectRatio="xMidYMid meet">
-          <path class="hero-curve-line" d="M40,360 C100,358 140,352 185,340 C255,320 270,130 360,92 C430,62 500,88 560,150 C590,181 605,240 620,320" />
-          <circle class="hero-curve-dot" cx="360" cy="92" r="7" />
-          <circle class="hero-curve-dot hero-curve-dot-small" cx="185" cy="340" r="4" />
-          <circle class="hero-curve-dot hero-curve-dot-small" cx="560" cy="150" r="4" />
-        </svg>
-        <span class="hero-dot hero-dot-1"></span>
-        <span class="hero-dot hero-dot-2"></span>
-        <span class="hero-dot hero-dot-3"></span>
-        <span class="hero-dot hero-dot-4"></span>
-        <span class="hero-dot hero-dot-5"></span>
-        <span class="hero-dot hero-dot-6"></span>
-        <span class="hero-dot hero-dot-7"></span>
-        <span class="hero-dot hero-dot-8"></span>
-        <span class="hero-dot hero-dot-9"></span>
-        <span class="hero-dot hero-dot-10"></span>
-      </div>
-      <p class="visually-hidden">Background photograph: a locust swarm moving across a golden field.</p>
+      <aside class="hero-note" aria-label="Field note for 19.4.1">
+        <p class="hero-note-label">FIELD NOTE · 19.4.1</p>
+        <p class="hero-note-text">A population is <strong>all the organisms of one species</strong> living in the same area at the same time.</p>
+        <p class="hero-note-zh" lang="zh-Hant">種群：同一時間、同一地區內同種生物的所有個體。</p>
+      </aside>
+      <figure class="hero-photo-credit">Etosha sunset · photo by Francesco Ungaro / Pexels</figure>
     </header>
 
     <nav class="jump-nav" aria-label="Lesson navigation">
       <a href="#starter">Starter</a>
+      <a href="#objectives-one">Objectives</a>
       <a href="#key-terms">Key terms</a>
       <a href="#part-one">Core 1–6</a>
       <a href="#organisation">Zoom out</a>
       <a href="#point-5">Growth curve</a>
       <a href="#part-two">Extended 7</a>
       <a href="#lab">Growth lab</a>
+      <a href="#pulse">Predator–prey</a>
       <a href="#plenary">Plenary</a>
     </nav>
 
@@ -94,6 +85,17 @@
           </figure>
         </section>
 
+        <section class="objectives-panel" id="objectives-one" aria-labelledby="objectives-one-title">
+          <p class="section-kicker">LEARNING OBJECTIVES · CORE 1–6</p>
+          <h3 id="objectives-one-title">What · Why · How</h3>
+          <div class="objective-triad">
+            <div><h4>What</h4><p>Define population, community and ecosystem; name the four growth factors; identify the four phases of the sigmoid curve.</p></div>
+            <div><h4>Why</h4><p>Explain why populations change, and why a habitat cannot support unlimited growth.</p></div>
+            <div><h4>How</h4><p>Interpret population graphs, calculate net change, and use evidence from a curve or data table.</p></div>
+          </div>
+          <p class="syllabus-note"><strong>Coverage check:</strong> each card below quotes the official Cambridge wording for one numbered Core statement (19.4.1–19.4.6). The Extended section quotes Supplement statement 19.4.7.</p>
+        </section>
+
         <section class="glossary" id="key-terms" aria-labelledby="glossary-title">
           <div class="section-heading">
             <p class="section-kicker">A QUICK LANGUAGE GUIDE</p>
@@ -113,17 +115,6 @@
             <span><strong>Stationary phase</strong> <span lang="zh-Hant">穩定期</span></span>
             <span><strong>Death phase</strong> <span lang="zh-Hant">衰退期</span></span>
           </div>
-        </section>
-
-        <section class="objectives-panel" aria-labelledby="objectives-one-title">
-          <p class="section-kicker">LEARNING OBJECTIVES · CORE 1–6</p>
-          <h3 id="objectives-one-title">What · Why · How</h3>
-          <div class="objective-triad">
-            <div><h4>What</h4><p>Define population, community and ecosystem; name the four growth factors; identify the four phases of the sigmoid curve.</p></div>
-            <div><h4>Why</h4><p>Explain why populations change, and why a habitat cannot support unlimited growth.</p></div>
-            <div><h4>How</h4><p>Interpret population graphs, calculate net change, and use evidence from a curve or data table.</p></div>
-          </div>
-          <p class="syllabus-note"><strong>Coverage check:</strong> each card below quotes the official Cambridge wording for one numbered Core statement (19.4.1–19.4.6). The Extended section quotes Supplement statement 19.4.7.</p>
         </section>
 
         <div class="sequence-heading">
@@ -456,6 +447,56 @@
           <p class="model-note">Model note: this is a teaching model, not a precise forecast. The dashed line is the food-based ceiling; waste, disease and predation can hold the population below it.</p>
         </section>
 
+        <section class="pulse-panel" id="pulse" aria-labelledby="pulse-title">
+          <div class="pulse-heading">
+            <p class="section-kicker">INTERACTIVE SIMULATION · EXTENDED 19.4.4 &amp; 19.4.7</p>
+            <h3 id="pulse-title">Predator–Prey Pulse</h3>
+            <p>Run a savanna food chain. Gazelles eat grass; lions hunt gazelles. Change rainfall, hunting pressure and disease, then watch one population chase the other.</p>
+          </div>
+          <div class="pulse-grid">
+            <div class="pulse-scene-wrap">
+              <canvas id="pulse-canvas" width="720" height="430" aria-label="Animated savanna scene with gazelles, lions, grass and acacia trees"></canvas>
+              <div class="pulse-overlay">
+                <span class="pulse-chip prey">Gazelles <strong id="pulse-prey">180</strong></span>
+                <span class="pulse-chip predator">Lions <strong id="pulse-lion">14</strong></span>
+                <span class="pulse-chip time" id="pulse-time">Year 0</span>
+              </div>
+              <p class="pulse-caption">Each gazelle icon ≈ 9 animals · each lion icon ≈ 4 lions</p>
+            </div>
+            <div class="pulse-side">
+              <div class="pulse-controls">
+                <label>Rainfall / grass <span class="range-value" id="pulse-rain-value">70</span><input id="pulse-rain" type="range" min="20" max="100" value="70" step="1" /></label>
+                <label>Lion hunting pressure <span class="range-value" id="pulse-hunt-value">55</span><input id="pulse-hunt" type="range" min="20" max="100" value="55" step="1" /></label>
+                <label>Disease in gazelles <span class="range-value" id="pulse-disease-value">10</span><input id="pulse-disease" type="range" min="0" max="100" value="10" step="1" /></label>
+              </div>
+              <div class="pulse-buttons">
+                <button class="action-button" id="pulse-play" type="button">Pause</button>
+                <button class="action-button action-button-ghost" id="pulse-drought" type="button">Trigger drought</button>
+                <button class="action-button action-button-ghost" id="pulse-reset" type="button">Reset</button>
+              </div>
+              <div class="pulse-note" id="pulse-note" aria-live="polite">
+                <p><strong>Watch the lag.</strong> Gazelles respond to grass first; lions follow the food supply.</p>
+              </div>
+              <div class="pulse-legend" aria-label="Graph legend">
+                <span><i class="pulse-dot prey-dot"></i>Gazelles</span>
+                <span><i class="pulse-dot predator-dot"></i>Lions</span>
+              </div>
+              <div class="pulse-try">
+                <p class="pulse-try-title">Try this</p>
+                <ul>
+                  <li>Push hunting pressure to 100 and watch the gazelle line.</li>
+                  <li>Trigger a drought. Which population reacts first?</li>
+                  <li>Find a setting where both populations keep cycling.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="pulse-graph-wrap">
+            <canvas id="pulse-graph" width="1120" height="340" aria-label="Two-line graph of gazelle and lion populations over time"></canvas>
+          </div>
+          <p class="model-note">Model note: this is a teaching model of a predator–prey cycle, not a forecast. Predator–prey cycles are an extension; the syllabus factors are food supply, competition, predation and disease.</p>
+        </section>
+
         <section class="response-panel extended-response" aria-labelledby="open-ended-extended-title">
           <p class="section-kicker">OPEN-ENDED PRACTICE · EXTENDED 19.4.7</p>
           <h3 id="open-ended-extended-title">Explain the plateau</h3>
@@ -484,6 +525,11 @@
       </section>
     </main>
 
+    <section class="creator-strip" aria-label="Creator credit">
+      <span class="creator-badge"><img src="/ppt-assets/joyce-giraffe.gif" alt="Animated cartoon giraffe taking a selfie" /></span>
+      <p>Created by Ms. Joyce Ho</p>
+    </section>
+
     <footer id="sources" class="site-footer">
       <p class="section-kicker">SYLLABUS ALIGNMENT</p>
       <p>Aligned to Cambridge IGCSE Biology 0610, 2026–2028 syllabus, section 19.4 “Populations” (Core 1–6; Supplement 7). In this lesson, Supplement is labelled Extended (Supplement).</p>
@@ -491,6 +537,6 @@
       <p class="footer-note">Photographs are local copies of web images selected for this lesson; the diagrams are adapted from the supplied 19.4 Populations teaching deck. Image credits are listed in the repository README. Built on the structure of the <a href="https://github.com/biology-JH/monohybrid_inheritance" target="_blank" rel="noreferrer">monohybrid_inheritance</a> lesson template.</p>
       <a class="back-to-top" href="#top">Back to the top ↑</a>
     </footer>
-    <script type="module" src="/src/app.js?v=20261210a"></script>
+    <script type="module" src="/src/app.js?v=20261210b"></script>
   </body>
 </html>

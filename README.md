@@ -8,7 +8,7 @@ The lesson is built with plain HTML, CSS and ES modules. There is no build frame
 
 ## What is in the lesson
 
-The page opens with a locust-swarm starter and a prediction poll, then a bilingual glossary of 12 key terms. The Core section covers all six Core statements in order, with a “Zoom out” levels-of-organisation explorer, a four-factor balance model, a playable sigmoid curve, a yeast-gradient reader, a population balance calculator, and a Core video recap. The Extended section covers Supplement statement 19.4.7 with a sorting starter, a phase-by-phase explainer, an Extended video recap, and the **Limiting Factor Lab** — a live simulation with a pond scene, a phase-coloured growth curve, sliders for food, predation, disease and waste, five scenarios, and three challenges. The lesson ends with an eight-question plenary quiz, a score, and a reflection.
+The page opens with a savanna header and a locust-swarm starter with a prediction poll. The Core learning objectives (What / Why / How) come next, followed by a bilingual glossary of 12 key terms. The Core section covers all six Core statements in order, with a “Zoom out” levels-of-organisation explorer, a four-factor balance model, a playable sigmoid curve, a yeast-gradient reader, a population balance calculator, and a Core video recap. The Extended section covers Supplement statement 19.4.7 with a sorting starter, a phase-by-phase explainer, an Extended video recap, and two canvas simulations: the **Limiting Factor Lab** — a pond model with a phase-coloured growth curve, sliders for food, predation, disease and waste, five scenarios, and three challenges — and **Predator–Prey Pulse**, a savanna food-chain model with gazelles, lions, seasonal rainfall, drought, a live two-axis graph and guided “Try this” prompts. The lesson ends with an eight-question plenary quiz, a score, and a reflection.
 
 Every syllabus card contains the official Cambridge wording, a plain-language explanation, an example, at least one image, a self-check section, and — where relevant — an interactive widget. Core cards are labelled `Core · 19.4.x`; the Supplement card is labelled `Extended (Supplement) · 19.4.7`.
 
@@ -41,13 +41,10 @@ Open <http://localhost:8000>. The repository includes `ppt-assets`, `logo.svg` a
 To produce the same `dist/` folder that Vercel uses:
 
 ```bash
-mkdir -p dist dist/src
-cp index.html dist/index.html
-cp src/styles.css src/app.js src/data.js src/widgets.js src/ui.js dist/src/
-cp public/manus-routes.json dist/manus-routes.json
-cp public/logo.svg dist/logo.svg
-cp -R public/ppt-assets dist/ppt-assets
+bash build.sh
 ```
+
+The same script is the Vercel build command. It writes a self-contained `dist/` folder.
 
 ## Project structure
 
@@ -56,10 +53,10 @@ cp -R public/ppt-assets dist/ppt-assets
 | `index.html` | Page shell, hero, jump navigation, static sections, video embeds, lab markup and quiz containers |
 | `src/app.js` | Renders the seven syllabus cards from `data.js`, mounts widgets, initializes every section |
 | `src/data.js` | Exact syllabus quotes, explanations, examples, images, glossary, phase notes, quiz questions, lab presets |
-| `src/widgets.js` | All interactive logic: poll, flip cards, organisation explorer, factor model, curve explorer, yeast gradient, balance calculator, sorting, Limiting Factor Lab, quiz |
+| `src/widgets.js` | All interactive logic: poll, flip cards, organisation explorer, factor model, curve explorer, yeast gradient, balance calculator, sorting, Limiting Factor Lab, Predator–Prey Pulse, hero canvas, quiz |
 | `src/ui.js` | Shared helpers for escaping, number formatting, count-up animation, scroll reveals and confetti |
 | `src/styles.css` | Design tokens and all component, responsive, print and reduced-motion styles |
-| `public/ppt-assets/` | Diagrams adapted from the supplied teaching deck and locally stored web photographs |
+| `public/ppt-assets/` | Diagrams adapted from the supplied teaching deck, locally stored web photographs, and the animated giraffe credit GIF |
 | `public/logo.svg` | Sigmoid-curve site mark |
 | `vercel.json` | Static `dist/` build command |
 | `research-sources.md` | Syllabus audit, video verification, image credits and design notes |
@@ -74,7 +71,7 @@ The photographs are local copies of web images selected to make the lesson more 
 
 | File | Subject | Source title |
 | --- | --- | --- |
-| `hero_locusts_web.jpg` | Locust swarm over a field | “Photos: The Locust Swarms of 2020” — The Atlantic |
+| `hero_savanna_web.jpg` | Giraffe at a waterhole in golden savanna light | “A giraffe standing by the water at sunset” — Francesco Ungaro, Pexels (Pexels License) |
 | `wildebeest_herd_web.jpg` | Wildebeest herd in savanna | “Herd of Wildebeest Running in Savannah” — Raffi Maghdessian, Fine Art America |
 | `woodland_community_web.jpg` | Sunlit woodland | “Woodland Forest Stock Photos” — iStock |
 | `pond_ecosystem_web.jpg` | Dragonfly on reeds at a pond | “Dragonfly Pond Stock Photos” — iStock |
@@ -86,9 +83,11 @@ The photographs are local copies of web images selected to make the lesson more 
 
 The diagrams `levels_organisation.png`, `sigmoid_labelled.png`, `sigmoid_gradient.png` and `yeast_graph.png` are adapted from the supplied `19.4-Populations.pptx` teaching deck.
 
+The animated giraffe in the creator strip (`joyce-giraffe.gif`) was supplied by Ms. Joyce Ho and is displayed at 50 pt above the syllabus alignment box. “Created by Ms. Joyce Ho” is set at 24 px.
+
 ## Accessibility and behaviour
 
-The page uses semantic sections and headings, visible focus styles, labelled form controls, `aria-live` feedback for interactive widgets, keyboard-operable tabs and buckets, and a `prefers-reduced-motion` mode that disables the major animations. The lab and quiz work without a mouse. The page is responsive at phone, tablet and desktop widths; dense diagrams link to a full-size image, and the mobile organisation diagram scrolls horizontally with a visible hint.
+The page uses semantic sections and headings, visible focus styles, labelled form controls, `aria-live` feedback for interactive widgets, keyboard-operable tabs and buckets, and a `prefers-reduced-motion` mode that disables the major animations. The lab, Predator–Prey Pulse and quiz work without a mouse. The page is responsive at phone, tablet and desktop widths; dense diagrams link to a full-size image, and the mobile organisation diagram scrolls horizontally with a visible hint. Canvas scenes are labelled for assistive technology, and the visual model is always backed by text controls and explanations.
 
 ## Template lineage
 

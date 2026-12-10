@@ -7,6 +7,8 @@ import {
   initBalance,
   initSorting,
   initLab,
+  initHeroCanvas,
+  initPulse,
   initQuiz,
   initReveals
 } from './widgets.js';
@@ -79,5 +81,7 @@ initOrganisation();
 initBalance();
 initSorting();
 initLab();
+initHeroCanvas();
+initPulse();
 initQuiz();
 initReveals();

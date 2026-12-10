@@ -60,7 +60,7 @@ A second checked video (not embedded): **19. Organisms & Their Environment (Part
 
 The supplied deck's images are small (most 400–1000 px). Higher-resolution web photographs were selected to beautify the page while keeping the lesson's original examples. The site stores local copies in `public/ppt-assets/`.
 
-- `hero_locusts_web.jpg` — locust swarm over a field. Search result title: "Photos: The Locust Swarms of 2020 – The Atlantic" (2000 × 1333). Source page not captured; image supplied via Manus image search CDN.
+- `hero_savanna_web.jpg` — giraffe at a waterhole in golden savanna light. Source: "A giraffe standing by the water at sunset" by Francesco Ungaro, Pexels photo 26729463, https://www.pexels.com/photo/a-giraffe-standing-by-the-water-at-sunset-26729463/. Pexels License (free to use). Cropped to a 2:1 header and colour-graded locally.
 - `wildebeest_herd_web.jpg` — wildebeest herd in savanna. Search result title: "Herd Of Wildebeest Running In Savannah Photograph by Raffi Maghdessian – Fine Art America" (900 × 600).
 - `woodland_community_web.jpg` — sunlit woodland. Search result title: "3,829,800+ Woodland Forest Stock Photos and Royalty-Free Pictures – iStock" (612 × 382).
 - `pond_ecosystem_web.jpg` — dragonfly on reeds at a pond. Search result title: "11,300+ Dragonfly Pond Stock Photos and Royalty-Free Pictures – iStock" (612 × 453).
@@ -69,6 +69,7 @@ The supplied deck's images are small (most 400–1000 px). Higher-resolution web
 - `diseased_leaf_web.jpg` — leaf with blight spots. Search result title: "Early leaf blight disease identification, control, prevention" (570 × 399).
 - `petri_dish_web.jpg` — bacterial colonies on an agar plate. Search result title: "Petri Dish with Bacterial Colonies [IMAGE] | EurekAlert! Science News Releases" (400 × 300); source site https://www.eurekalert.org.
 - `fermentation_flask_web.jpg` — yeast fermentation flask with a fermentation lock. Search result title: "Yeast Fermentation Experiment by Trevor Clifford Photography / Science Photo Library" (606 × 900).
+- `joyce-giraffe.gif` — animated cartoon giraffe taking a selfie, supplied by Ms. Joyce Ho. Resized to 180 × 180 and optimized to 52 frames for the creator strip.
 
 Keep the source credits in the repository README and the page footer. Replace any image if the school requires a different licence.
 
@@ -90,3 +91,5 @@ The new lesson keeps that structure and visual language but uses a new palette a
 - Phase explainer tabs.
 - Limiting Factor Lab: real-time population simulation with a pond scene and phase-coloured growth curve.
 - Eight-question final plenary quiz with feedback, score and confetti.
+- Predator–Prey Pulse: a second canvas simulation with gazelles, lions, seasonal rainfall, drought, a live two-axis graph and guided prompts.
+- Savanna hero canvas with drifting golden particles, a field-note card and a photographic header.
