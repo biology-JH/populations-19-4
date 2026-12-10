@@ -1,5 +1,7 @@
 # Populations — Cambridge IGCSE Biology 0610 (19.4)
 
+**Live lesson:** <https://populations-19-4.vercel.app/> · **Repository:** <https://github.com/biology-JH/populations-19-4>
+
 An interactive, single-page lesson for section **19.4 Populations** of the Cambridge IGCSE Biology 0610 syllabus (2026–2028). The page follows the structure and visual language of the [`biology-JH/monohybrid_inheritance`](https://github.com/biology-JH/monohybrid_inheritance) lesson template: editorial paper-and-ink styling, a Core part followed by an Extended (Supplement) part, syllabus cards with quick checks, videos, a plenary, and a syllabus footer.
 
 The lesson is built with plain HTML, CSS and ES modules. There is no build framework and no runtime dependency. A static build is configured for Vercel.
