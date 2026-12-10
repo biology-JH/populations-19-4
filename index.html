@@ -1,0 +1,496 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#183b32" />
+    <meta name="description" content="An interactive Cambridge IGCSE Biology 0610 lesson on populations, communities, ecosystems, population growth factors and the sigmoid curve. Core 19.4.1–6 and Extended (Supplement) 19.4.7." />
+    <title>Populations | Biology 19.4</title>
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles.css?v=20261210a" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">BIOLOGY 19.4 · CAMBRIDGE IGCSE 0610</p>
+        <h1>Populations</h1>
+        <p class="hero-lede">One species. One place. One moment in time. Watch the numbers rise, settle — and sometimes crash.</p>
+        <div class="hero-meta">
+          <span>Part 1 · Core 1–6</span>
+          <span>Part 2 · Extended (Supplement) 7</span>
+        </div>
+        <a class="hero-link" href="#starter">Start with a swarm <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg class="hero-curve" viewBox="0 0 620 430" preserveAspectRatio="xMidYMid meet">
+          <path class="hero-curve-line" d="M40,360 C100,358 140,352 185,340 C255,320 270,130 360,92 C430,62 500,88 560,150 C590,181 605,240 620,320" />
+          <circle class="hero-curve-dot" cx="360" cy="92" r="7" />
+          <circle class="hero-curve-dot hero-curve-dot-small" cx="185" cy="340" r="4" />
+          <circle class="hero-curve-dot hero-curve-dot-small" cx="560" cy="150" r="4" />
+        </svg>
+        <span class="hero-dot hero-dot-1"></span>
+        <span class="hero-dot hero-dot-2"></span>
+        <span class="hero-dot hero-dot-3"></span>
+        <span class="hero-dot hero-dot-4"></span>
+        <span class="hero-dot hero-dot-5"></span>
+        <span class="hero-dot hero-dot-6"></span>
+        <span class="hero-dot hero-dot-7"></span>
+        <span class="hero-dot hero-dot-8"></span>
+        <span class="hero-dot hero-dot-9"></span>
+        <span class="hero-dot hero-dot-10"></span>
+      </div>
+      <p class="visually-hidden">Background photograph: a locust swarm moving across a golden field.</p>
+    </header>
+
+    <nav class="jump-nav" aria-label="Lesson navigation">
+      <a href="#starter">Starter</a>
+      <a href="#key-terms">Key terms</a>
+      <a href="#part-one">Core 1–6</a>
+      <a href="#organisation">Zoom out</a>
+      <a href="#point-5">Growth curve</a>
+      <a href="#part-two">Extended 7</a>
+      <a href="#lab">Growth lab</a>
+      <a href="#plenary">Plenary</a>
+    </nav>
+
+    <main>
+      <section class="lesson-part" id="part-one" aria-labelledby="part-one-title">
+        <div class="part-heading">
+          <p class="eyebrow">PART 1 · CORE 19.4.1–19.4.6</p>
+          <h2 id="part-one-title">Count, connect, explain</h2>
+          <p>Core is the foundation for every learner. Work through the six official Core points, then test the ideas in the balance model.</p>
+        </div>
+
+        <section class="starter feature-panel" id="starter" aria-labelledby="starter-title">
+          <div class="starter-copy">
+            <p class="section-kicker">STARTER · PREDICT, THEN EXPLAIN</p>
+            <h3 id="starter-title">Boom or bust?</h3>
+            <p>After good rain, grass grows across a dry plain. Locust numbers can explode into a swarm. What do you predict will happen next — and why?</p>
+            <div class="starter-poll" id="starter-poll">
+              <div class="poll-options" role="group" aria-label="Predict the locust population">
+                <button class="poll-option" type="button" data-choice="rise">Keep rising forever</button>
+                <button class="poll-option" type="button" data-choice="plateau">Level off</button>
+                <button class="poll-option" type="button" data-choice="crash">Boom, then crash</button>
+              </div>
+              <div class="poll-feedback" id="starter-feedback" aria-live="polite">
+                <p><strong>Make a prediction.</strong> There is no wrong first answer — the explanation is the point.</p>
+              </div>
+              <div class="mini-chart" id="starter-chart" aria-hidden="true">
+                <svg viewBox="0 0 520 180" role="img" aria-label="A small population curve preview">
+                  <g class="mini-grid">
+                    <line x1="46" y1="20" x2="46" y2="150"></line>
+                    <line x1="46" y1="150" x2="500" y2="150"></line>
+                  </g>
+                  <path id="starter-curve" class="mini-curve" d="M46,148 L500,148" />
+                  <text x="52" y="38" class="mini-label">Population</text>
+                  <text x="455" y="170" class="mini-label">Time</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <figure class="image-frame starter-image">
+            <img src="/ppt-assets/locust_swarm_web.jpg" alt="A dense locust swarm flying over a golden field" />
+            <figcaption>Locusts over a field · a population can change fast</figcaption>
+          </figure>
+        </section>
+
+        <section class="glossary" id="key-terms" aria-labelledby="glossary-title">
+          <div class="section-heading">
+            <p class="section-kicker">A QUICK LANGUAGE GUIDE</p>
+            <h3 id="glossary-title">Key terms · English and 繁體中文</h3>
+            <p>Tap a card to reveal the meaning. The English term and Traditional Chinese translation stay visible on the front.</p>
+          </div>
+          <div class="term-grid" id="term-grid" aria-label="Key term flip cards"></div>
+          <div class="glossary-actions">
+            <button class="action-button action-button-ghost" id="flip-all-terms" type="button">Flip all cards</button>
+            <span class="translation-note">Supporting term: habitat 棲息地. It is useful language, but it is not one of the six Core statements in 19.4.</span>
+          </div>
+          <div class="phase-language" aria-label="Growth curve phase terms in English and Traditional Chinese">
+            <span class="phase-language-label">Curve language</span>
+            <span><strong>Sigmoid curve</strong> <span lang="zh-Hant">S形曲線</span></span>
+            <span><strong>Lag phase</strong> <span lang="zh-Hant">遲滯期</span></span>
+            <span><strong>Exponential phase</strong> <span lang="zh-Hant">指數期</span></span>
+            <span><strong>Stationary phase</strong> <span lang="zh-Hant">穩定期</span></span>
+            <span><strong>Death phase</strong> <span lang="zh-Hant">衰退期</span></span>
+          </div>
+        </section>
+
+        <section class="objectives-panel" aria-labelledby="objectives-one-title">
+          <p class="section-kicker">LEARNING OBJECTIVES · CORE 1–6</p>
+          <h3 id="objectives-one-title">What · Why · How</h3>
+          <div class="objective-triad">
+            <div><h4>What</h4><p>Define population, community and ecosystem; name the four growth factors; identify the four phases of the sigmoid curve.</p></div>
+            <div><h4>Why</h4><p>Explain why populations change, and why a habitat cannot support unlimited growth.</p></div>
+            <div><h4>How</h4><p>Interpret population graphs, calculate net change, and use evidence from a curve or data table.</p></div>
+          </div>
+          <p class="syllabus-note"><strong>Coverage check:</strong> each card below quotes the official Cambridge wording for one numbered Core statement (19.4.1–19.4.6). The Extended section quotes Supplement statement 19.4.7.</p>
+        </section>
+
+        <div class="sequence-heading">
+          <p class="section-kicker">SYLLABUS SEQUENCE · CORE 1–6</p>
+          <h3>One statement at a time</h3>
+          <p>Every card is tagged with its official number, quotes the syllabus, explains the idea, and ends with self-check questions.</p>
+        </div>
+        <div id="core-points-early" class="point-list" aria-label="Core syllabus points 1 to 3"></div>
+
+        <section class="organisation-panel" id="organisation" aria-labelledby="organisation-title">
+          <div class="organisation-copy">
+            <p class="section-kicker">INTERACTIVE · CORE 19.4.1–19.4.3</p>
+            <h3 id="organisation-title">Zoom out: one species to the whole ecosystem</h3>
+            <p>Click a level to see what it includes. The same woodland can be described at four different scales — and each scale answers a different question.</p>
+            <div class="level-tabs" role="tablist" aria-label="Levels of organisation">
+              <button type="button" class="level-tab is-active" data-level="species" role="tab" aria-selected="true">Species</button>
+              <button type="button" class="level-tab" data-level="population" role="tab" aria-selected="false">Population</button>
+              <button type="button" class="level-tab" data-level="community" role="tab" aria-selected="false">Community</button>
+              <button type="button" class="level-tab" data-level="ecosystem" role="tab" aria-selected="false">Ecosystem</button>
+            </div>
+            <div class="level-info" id="level-info" aria-live="polite">
+              <p class="level-kicker">SPECIES · 物種</p>
+              <p class="level-definition">A group of organisms that can breed together to produce fertile offspring.</p>
+              <p class="level-detail">One rabbit is an individual of a species. A species is not the same as a population: the population is all the individuals of that species in one place at one time.</p>
+            </div>
+          </div>
+          <div class="organisation-scene" id="organisation-scene" data-level="species" aria-label="Interactive nested diagram: species inside population inside community inside ecosystem">
+            <svg viewBox="0 0 640 540" role="img" aria-labelledby="organisation-svg-title">
+              <title id="organisation-svg-title">Nested levels of organisation in a woodland</title>
+              <defs>
+                <linearGradient id="eco-sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#e8f1e3" />
+                  <stop offset="1" stop-color="#d7e7cd" />
+                </linearGradient>
+              </defs>
+              <g class="scene-level scene-ecosystem">
+                <rect x="16" y="18" width="608" height="504" rx="30" fill="url(#eco-sky)" stroke="#285748" stroke-width="3" />
+                <text x="38" y="52" class="scene-label scene-label-eco">ECOSYSTEM · 生態系統</text>
+                <circle cx="556" cy="70" r="24" fill="#e8b95c" class="scene-sun" />
+                <path d="M520 118 q14 -18 28 0 q18 -12 28 8 q14 2 6 14 h-62 q-10 -12 0 -22z" fill="#fffdf8" opacity="0.85" />
+                <path d="M38 452 q80 -26 160 0 t160 0 t160 0 t96 0 v70 h-576z" fill="#c9dcc0" />
+                <path d="M38 486 q70 -18 140 0 t140 0 t140 0 t140 0 v36 h-560z" fill="#a9c9a1" />
+                <path d="M420 478 q40 -14 80 0 t80 0 v28 h-160z" fill="#8db8ad" />
+                <path d="M432 486 q34 -8 68 0" fill="none" stroke="#e8f1e3" stroke-width="3" stroke-linecap="round" />
+                <circle cx="76" cy="478" r="3" fill="#6f8f63" />
+                <circle cx="96" cy="492" r="2.5" fill="#6f8f63" />
+                <circle cx="118" cy="474" r="2" fill="#6f8f63" />
+                <text x="38" y="506" class="scene-sub">Sunlight · water · soil · air</text>
+              </g>
+              <g class="scene-level scene-community">
+                <rect x="92" y="102" width="456" height="350" rx="26" fill="#e3edda" stroke="#4d7563" stroke-width="2.5" />
+                <text x="112" y="136" class="scene-label">COMMUNITY · 群落</text>
+                <g class="scene-tree" transform="translate(150 220)">
+                  <rect x="-6" y="36" width="12" height="38" rx="4" fill="#8a6a44" />
+                  <circle cx="0" cy="18" r="30" fill="#5e8b61" />
+                  <circle cx="-18" cy="30" r="20" fill="#6d9a6a" />
+                  <circle cx="18" cy="30" r="20" fill="#4f7d55" />
+                </g>
+                <g class="scene-tree" transform="translate(492 230)">
+                  <rect x="-5" y="30" width="10" height="32" rx="3" fill="#8a6a44" />
+                  <circle cx="0" cy="12" r="24" fill="#4f7d55" />
+                  <circle cx="-14" cy="24" r="16" fill="#6d9a6a" />
+                  <circle cx="14" cy="24" r="16" fill="#5e8b61" />
+                </g>
+                <g class="scene-flower" transform="translate(180 398)">
+                  <path d="M0 0 v22" stroke="#4f7d55" stroke-width="3" />
+                  <circle cx="0" cy="-2" r="6" fill="#e8b95c" />
+                  <circle cx="-7" cy="4" r="4" fill="#fffdf8" />
+                  <circle cx="7" cy="4" r="4" fill="#fffdf8" />
+                </g>
+                <g class="scene-flower" transform="translate(432 404)">
+                  <path d="M0 0 v18" stroke="#4f7d55" stroke-width="3" />
+                  <circle cx="0" cy="-2" r="5" fill="#bd624e" />
+                  <circle cx="-6" cy="3" r="3.5" fill="#fffdf8" />
+                  <circle cx="6" cy="3" r="3.5" fill="#fffdf8" />
+                </g>
+                <g class="scene-fox" transform="translate(250 394)">
+                  <ellipse cx="0" cy="0" rx="18" ry="9" fill="#bd624e" />
+                  <circle cx="16" cy="-6" r="7" fill="#bd624e" />
+                  <path d="M13 -12 l3 -7 l3 7z" fill="#8d4334" />
+                  <path d="M-16 0 q-10 4 -13 -2" fill="none" stroke="#bd624e" stroke-width="4" stroke-linecap="round" />
+                </g>
+                <g class="scene-bird" transform="translate(340 180)">
+                  <path d="M0 0 q10 -9 20 0 q-10 -3 -20 0z" fill="#49645c" />
+                  <path d="M20 0 q8 -6 14 0" fill="none" stroke="#49645c" stroke-width="2.5" />
+                </g>
+                <g class="scene-mushroom" transform="translate(300 408)">
+                  <path d="M0 0 v8" stroke="#fffdf8" stroke-width="3" />
+                  <path d="M-7 0 q7 -10 14 0z" fill="#d6aa5c" />
+                </g>
+                <text x="112" y="432" class="scene-sub">Trees · flowers · fox · bird · fungi</text>
+              </g>
+              <g class="scene-level scene-population">
+                <rect x="186" y="238" width="268" height="150" rx="22" fill="#f7ecd2" stroke="#b78a45" stroke-width="2.5" />
+                <text x="204" y="268" class="scene-label scene-label-pop">POPULATION · 種群</text>
+                <g class="rabbit" transform="translate(224 316)">
+                  <ellipse cx="0" cy="0" rx="12" ry="9" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <circle cx="9" cy="-7" r="6" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <path d="M6 -12 l-2 -10 M11 -12 l2 -10" stroke="#8a6a44" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="11" cy="-8" r="1" fill="#18352e" />
+                </g>
+                <g class="rabbit" transform="translate(270 348)">
+                  <ellipse cx="0" cy="0" rx="12" ry="9" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <circle cx="9" cy="-7" r="6" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <path d="M6 -12 l-2 -10 M11 -12 l2 -10" stroke="#8a6a44" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="11" cy="-8" r="1" fill="#18352e" />
+                </g>
+                <g class="rabbit" transform="translate(330 312)">
+                  <ellipse cx="0" cy="0" rx="12" ry="9" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <circle cx="9" cy="-7" r="6" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <path d="M6 -12 l-2 -10 M11 -12 l2 -10" stroke="#8a6a44" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="11" cy="-8" r="1" fill="#18352e" />
+                </g>
+                <g class="rabbit" transform="translate(390 350)">
+                  <ellipse cx="0" cy="0" rx="12" ry="9" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <circle cx="9" cy="-7" r="6" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <path d="M6 -12 l-2 -10 M11 -12 l2 -10" stroke="#8a6a44" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="11" cy="-8" r="1" fill="#18352e" />
+                </g>
+                <g class="rabbit" transform="translate(348 374)">
+                  <ellipse cx="0" cy="0" rx="12" ry="9" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <circle cx="9" cy="-7" r="6" fill="#fffdf8" stroke="#8a6a44" stroke-width="1.5" />
+                  <path d="M6 -12 l-2 -10 M11 -12 l2 -10" stroke="#8a6a44" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="11" cy="-8" r="1" fill="#18352e" />
+                </g>
+                <text x="204" y="380" class="scene-sub">All the rabbits · same area · same time</text>
+              </g>
+              <g class="scene-level scene-species">
+                <circle cx="448" cy="322" r="54" fill="#fffdf8" stroke="#bd624e" stroke-width="3" />
+                <text x="448" y="292" text-anchor="middle" class="scene-label scene-label-species">SPECIES · 物種</text>
+                <g class="rabbit rabbit-focus" transform="translate(448 326)">
+                  <ellipse cx="0" cy="0" rx="13" ry="10" fill="#fffdf8" stroke="#bd624e" stroke-width="2" />
+                  <circle cx="10" cy="-8" r="7" fill="#fffdf8" stroke="#bd624e" stroke-width="2" />
+                  <path d="M6 -14 l-2 -11 M12 -14 l2 -11" stroke="#bd624e" stroke-width="2.5" stroke-linecap="round" />
+                  <circle cx="12" cy="-9" r="1.2" fill="#18352e" />
+                </g>
+              </g>
+            </svg>
+          </div>
+          <p class="scene-hint">Swipe the diagram sideways to read the labels →</p>
+        </section>
+
+        <div id="core-points-late" class="point-list" aria-label="Core syllabus points 4 to 6"></div>
+
+        <section class="video-panel" id="core-video" aria-labelledby="core-video-title">
+          <div>
+            <p class="section-kicker">VIDEO RECAP · CORE 19.4.1–19.4.4</p>
+            <h3 id="core-video-title">Populations, communities and growth factors</h3>
+            <p>This cued segment of IGBioComplete’s topic 19.4 lesson covers the three ecological levels and the four factors that affect the rate of population growth. It runs from 0:33 to 3:03.</p>
+            <p><a href="https://www.youtube.com/watch?v=G70NN3aMg4o&amp;t=33s" target="_blank" rel="noreferrer">Open the full topic 19.4 video · IGBioComplete</a></p>
+          </div>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/G70NN3aMg4o?start=33&amp;end=183&amp;rel=0" title="IGCSE Biology 0610 topic 19.4: populations, communities, ecosystems and growth factors" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </section>
+
+        <section class="response-panel" aria-labelledby="open-ended-core-title">
+          <p class="section-kicker">OPEN-ENDED PRACTICE · CORE 19.4.4</p>
+          <h3 id="open-ended-core-title">Explain the balance</h3>
+          <article class="open-response" aria-labelledby="open-response-core-title">
+            <h4 id="open-response-core-title">A prediction with a reason</h4>
+            <p>A learner says, “If food is plentiful, a population will keep growing forever.” Evaluate this claim. Use the terms <em>birth rate</em>, <em>death rate</em> and at least two other limiting factors in your answer.</p>
+            <label for="open-response-core-answer">Write your explanation</label>
+            <textarea id="open-response-core-answer" rows="4" placeholder="Write your answer here."></textarea>
+            <details><summary>Self-check guidance</summary><p>Plentiful food can raise the birth rate and lower the death rate, so the population grows faster. But food is not the only factor: competition, predation and disease can increase deaths or reduce births. Space, water and waste may also become limiting. As the population grows, these factors become stronger, so growth slows and eventually the birth rate and death rate can become equal.</p></details>
+          </article>
+        </section>
+
+        <section class="practice-panel balance-panel" id="balance" aria-labelledby="balance-title">
+          <div class="practice-heading">
+            <p class="section-kicker">INTERACTIVE EXERCISE · CORE 19.4.6</p>
+            <h3 id="balance-title">Population balance calculator</h3>
+            <p>Change the numbers and watch the balance tip. Net change = (births + immigration) − (deaths + emigration). The syllabus focuses on birth and death rates; immigration and emigration are extra tools for thinking about open populations.</p>
+          </div>
+          <div class="balance-inputs">
+            <label>Starting population <input type="number" id="pop-start" value="5000" min="0" step="1" /></label>
+            <label>Births <input type="number" id="pop-births" value="850" min="0" step="1" /></label>
+            <label>Deaths <input type="number" id="pop-deaths" value="620" min="0" step="1" /></label>
+            <label>Immigration <input type="number" id="pop-immigration" value="110" min="0" step="1" /></label>
+            <label>Emigration <input type="number" id="pop-emigration" value="40" min="0" step="1" /></label>
+            <div class="balance-actions">
+              <button class="action-button" id="pop-calc" type="button">Calculate</button>
+              <button class="action-button action-button-ghost" id="pop-reset" type="button">Reset to birds</button>
+            </div>
+          </div>
+          <div class="balance-result" id="balance-result" aria-live="polite">
+            <p>Enter values and press Calculate to see the net change.</p>
+          </div>
+          <p class="model-note">Model note: this is a simple balance, not a forecast. Real populations also depend on age structure, movement and environmental change.</p>
+        </section>
+
+        <section class="plenary-panel" aria-labelledby="plenary-one-title">
+          <p class="section-kicker">PART 1 · PLENARY</p>
+          <h3 id="plenary-one-title">Exit ticket · check the Core</h3>
+          <div class="plenary-questions">
+            <details><summary>1 · A pond contains all its fish, water plants, insects, water, light and soil. Is this a population, a community or an ecosystem?</summary><p>An ecosystem: it contains the community of organisms and the non-living environment, interacting together.</p></details>
+            <details><summary>2 · A population has 850 births, 620 deaths, 110 immigrants and 40 emigrants. What is the net change?</summary><p>+300 individuals: (850 + 110) − (620 + 40) = 960 − 660.</p></details>
+            <details><summary>3 · On a sigmoid curve, what does a flat stationary phase tell you about birth rate and death rate?</summary><p>The birth rate and death rate are approximately equal, so the population size is stable (ignoring immigration and emigration).</p></details>
+            <details><summary>4 · Which phase has the steepest gradient, and what does that gradient mean?</summary><p>The exponential (log) phase. The steep gradient means the population is changing size at the fastest rate.</p></details>
+          </div>
+        </section>
+      </section>
+
+      <section class="lesson-part extended-part" id="part-two" aria-labelledby="part-two-title">
+        <div class="part-heading">
+          <p class="eyebrow">PART 2 · EXTENDED (SUPPLEMENT) 19.4.7</p>
+          <h2 id="part-two-title">Explain every phase</h2>
+          <p class="official-label">Cambridge labels this objective “Supplement”; this lesson marks it Extended (Supplement).</p>
+        </div>
+
+        <section class="starter feature-panel extended-starter" aria-labelledby="starter-two-title">
+          <div class="starter-copy">
+            <p class="section-kicker">STARTER · RETRIEVE AND SORT</p>
+            <h3 id="starter-two-title">Which level is it?</h3>
+            <p>Click a statement, then click the level it describes. Get all six right to unlock the Extended idea: a population is not just a number — it is a system of births, deaths and limits.</p>
+            <div class="sort-activity" id="sort-activity">
+              <div class="sort-items" id="sort-items" aria-label="Statements to classify">
+                <button class="sort-chip" type="button" data-answer="population">All the rabbits in a meadow</button>
+                <button class="sort-chip" type="button" data-answer="community">All the populations of plants, animals and fungi in a wood</button>
+                <button class="sort-chip" type="button" data-answer="ecosystem">A pond, its water, light, soil and all its organisms</button>
+                <button class="sort-chip" type="button" data-answer="population">All the oak trees on one hillside</button>
+                <button class="sort-chip" type="button" data-answer="ecosystem">Living organisms plus the non-living environment, interacting</button>
+                <button class="sort-chip" type="button" data-answer="community">All the different species living in a coral reef</button>
+              </div>
+              <div class="sort-buckets">
+                <div class="sort-bucket" data-bucket="population" tabindex="0" role="button" aria-label="Population bucket">
+                  <h4>Population</h4><p>one species · same area · same time</p><div class="bucket-drop"></div>
+                </div>
+                <div class="sort-bucket" data-bucket="community" tabindex="0" role="button" aria-label="Community bucket">
+                  <h4>Community</h4><p>all populations · different species</p><div class="bucket-drop"></div>
+                </div>
+                <div class="sort-bucket" data-bucket="ecosystem" tabindex="0" role="button" aria-label="Ecosystem bucket">
+                  <h4>Ecosystem</h4><p>community + environment</p><div class="bucket-drop"></div>
+                </div>
+              </div>
+              <p class="sort-feedback" id="sort-feedback" aria-live="polite">Pick a statement to begin.</p>
+            </div>
+          </div>
+          <figure class="image-frame starter-image">
+            <img src="/ppt-assets/wildebeest_herd_web.jpg" alt="A large herd of wildebeest and zebras moving together across a savanna" />
+            <figcaption>A wildebeest herd · one population in a savanna ecosystem</figcaption>
+          </figure>
+        </section>
+
+        <section class="objectives-panel extended-objectives" aria-labelledby="objectives-two-title">
+          <p class="section-kicker">LEARNING OBJECTIVES · EXTENDED (SUPPLEMENT) 19.4.7</p>
+          <h3 id="objectives-two-title">What · Why · How</h3>
+          <div class="objective-triad">
+            <div><h4>What</h4><p>Explain the factors that lead to the lag, exponential, stationary and death phases of the sigmoid curve.</p></div>
+            <div><h4>Why</h4><p>Use limiting factors and carrying capacity to explain why growth cannot continue forever.</p></div>
+            <div><h4>How</h4><p>Link birth rate and death rate to each phase, then test your explanation in the growth lab.</p></div>
+          </div>
+        </section>
+
+        <div class="sequence-heading">
+          <p class="section-kicker">SYLLABUS SEQUENCE · SUPPLEMENT 19.4.7</p>
+          <h3>Explain the shape</h3>
+          <p>The official syllabus calls this section Supplement. It asks you to explain, not just identify, each phase.</p>
+        </div>
+        <div id="extended-points" class="point-list" aria-label="Extended syllabus point 7"></div>
+
+        <section class="video-panel extended-video" id="extended-video" aria-labelledby="extended-video-title">
+          <div>
+            <p class="section-kicker">VIDEO RECAP · SUPPLEMENT 19.4.7</p>
+            <h3 id="extended-video-title">The sigmoid curve, explained</h3>
+            <p>This cued segment covers the four phases and the factors that lead to each one, including the role of limiting factors. It runs from 3:03 to the end of the topic 19.4 video.</p>
+            <p><a href="https://www.youtube.com/watch?v=G70NN3aMg4o&amp;t=183s" target="_blank" rel="noreferrer">Open the full topic 19.4 video · IGBioComplete</a></p>
+          </div>
+          <div class="video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/G70NN3aMg4o?start=183&amp;end=310&amp;rel=0" title="IGCSE Biology 0610 topic 19.4: the sigmoid curve and limiting factors" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; picture-in-picture; web-share" allowfullscreen></iframe>
+          </div>
+        </section>
+
+        <section class="lab-panel" id="lab" aria-labelledby="lab-title">
+          <div class="lab-heading">
+            <p class="section-kicker">INTERACTIVE SIMULATION · EXTENDED 19.4.7</p>
+            <h3 id="lab-title">Limiting Factor Lab</h3>
+            <p>Run a population in a closed habitat. Change the food supply, predation, disease and waste build-up. Watch the curve — and explain why it changes shape.</p>
+          </div>
+          <div class="lab-grid">
+            <div class="lab-scene-wrap">
+              <canvas id="lab-canvas" width="680" height="440" aria-label="Animated pond habitat with organisms"></canvas>
+              <div class="lab-overlay">
+                <span class="phase-badge phase-lag" id="lab-phase">Lag phase</span>
+                <span class="lab-time" id="lab-time">Time 0 h</span>
+              </div>
+              <p class="lab-scene-caption">Each dot = one organism. Green = fed; amber = stressed; red = diseased.</p>
+            </div>
+            <div class="lab-side">
+              <div class="lab-stats">
+                <div><span>Population</span><strong id="lab-pop">8</strong></div>
+                <div><span>Food level</span><strong id="lab-food">100%</strong></div>
+                <div><span>Waste</span><strong id="lab-waste">0%</strong></div>
+              </div>
+              <div class="lab-controls">
+                <label>Food richness <span class="range-value" id="lab-food-value">80</span><input type="range" id="lab-food-slider" min="20" max="100" value="80" step="1" /></label>
+                <label>Predation <span class="range-value" id="lab-predation-value">12</span><input type="range" id="lab-predation" min="0" max="100" value="12" step="1" /></label>
+                <label>Disease <span class="range-value" id="lab-disease-value">10</span><input type="range" id="lab-disease" min="0" max="100" value="10" step="1" /></label>
+                <label>Waste build-up <span class="range-value" id="lab-waste-value">90</span><input type="range" id="lab-waste-rate" min="0" max="100" value="90" step="1" /></label>
+                <label class="switch-row"><input type="checkbox" id="lab-unlimited" /> Unlimited resources (no limits)</label>
+                <p class="control-note">Food richness sets how much food the habitat can produce; the Food level stat shows the standing food.</p>
+              </div>
+              <div class="lab-buttons">
+                <button class="action-button" id="lab-play" type="button">Pause</button>
+                <button class="action-button action-button-ghost" id="lab-reset" type="button">Reset</button>
+                <select id="lab-preset" aria-label="Choose a scenario">
+                  <option value="balanced">Balanced pond</option>
+                  <option value="rich">Rich food, few predators</option>
+                  <option value="predator">Heavy predation</option>
+                  <option value="disease">Disease outbreak</option>
+                  <option value="closed">Closed flask: waste builds up</option>
+                </select>
+              </div>
+              <div class="lab-note" id="lab-note" aria-live="polite">
+                <p><strong>Start the run.</strong> The population is small, so growth is slow at first. This is the lag phase.</p>
+              </div>
+            </div>
+          </div>
+          <div class="lab-graph-wrap">
+            <canvas id="lab-graph" width="1120" height="360" aria-label="Population growth curve over time"></canvas>
+          </div>
+          <div class="lab-challenges" aria-label="Simulation challenges">
+            <p class="lab-challenges-title">Challenges</p>
+            <ul>
+              <li data-challenge="stationary"><span class="challenge-mark">○</span> Reach the stationary phase</li>
+              <li data-challenge="death"><span class="challenge-mark">○</span> Trigger a death phase</li>
+              <li data-challenge="stable"><span class="challenge-mark">○</span> Keep it stable for 5 seconds</li>
+            </ul>
+          </div>
+          <p class="model-note">Model note: this is a teaching model, not a precise forecast. The dashed line is the food-based ceiling; waste, disease and predation can hold the population below it.</p>
+        </section>
+
+        <section class="response-panel extended-response" aria-labelledby="open-ended-extended-title">
+          <p class="section-kicker">OPEN-ENDED PRACTICE · EXTENDED 19.4.7</p>
+          <h3 id="open-ended-extended-title">Explain the plateau</h3>
+          <article class="open-response" aria-labelledby="open-response-extended-title">
+            <h4 id="open-response-extended-title">Births still happen at carrying capacity</h4>
+            <p>In a yeast culture, the population stops rising at about 48 hours even though some cells are still dividing. Explain why the population does not keep growing. Refer to <em>limiting factors</em>, <em>birth rate</em> and <em>death rate</em>.</p>
+            <label for="open-response-extended-answer">Write your explanation</label>
+            <textarea id="open-response-extended-answer" rows="4" placeholder="Write your answer here."></textarea>
+            <details><summary>Self-check guidance</summary><p>At carrying capacity, births still occur, but deaths balance them. Limiting factors such as sugar depletion, competition, accumulation of ethanol or other waste, and changes in pH raise the death rate and/or lower the birth rate. When the birth rate equals the death rate, the population size stays approximately constant — the stationary phase. If limiting factors become stronger, the death rate exceeds the birth rate and the population enters the death phase.</p></details>
+          </article>
+        </section>
+
+        <section class="quiz-panel" id="plenary" aria-labelledby="plenary-title">
+          <div class="quiz-head">
+            <p class="section-kicker">FINAL PLENARY · ALL SEVEN SYLLABUS POINTS</p>
+            <h3 id="plenary-title">The big seven</h3>
+            <p>Answer eight questions. Each one is tagged with the syllabus point it checks. Can you explain the whole story?</p>
+          </div>
+          <div class="quiz-progress">
+            <span id="quiz-progress-label">Question 1 of 8</span>
+            <div class="progress-track"><i id="quiz-progress-bar"></i></div>
+          </div>
+          <div class="quiz-card" id="quiz-card" aria-live="polite"></div>
+          <div class="quiz-result" id="quiz-result" hidden></div>
+        </section>
+      </section>
+    </main>
+
+    <footer id="sources" class="site-footer">
+      <p class="section-kicker">SYLLABUS ALIGNMENT</p>
+      <p>Aligned to Cambridge IGCSE Biology 0610, 2026–2028 syllabus, section 19.4 “Populations” (Core 1–6; Supplement 7). In this lesson, Supplement is labelled Extended (Supplement).</p>
+      <p><a href="https://www.cambridgeinternational.org/Images/697203-2026-2028-syllabus.pdf" target="_blank" rel="noreferrer">Open the official Cambridge syllabus PDF</a> · <a href="https://www.youtube.com/watch?v=G70NN3aMg4o" target="_blank" rel="noreferrer">Topic 19.4 video by IGBioComplete</a></p>
+      <p class="footer-note">Photographs are local copies of web images selected for this lesson; the diagrams are adapted from the supplied 19.4 Populations teaching deck. Image credits are listed in the repository README. Built on the structure of the <a href="https://github.com/biology-JH/monohybrid_inheritance" target="_blank" rel="noreferrer">monohybrid_inheritance</a> lesson template.</p>
+      <a class="back-to-top" href="#top">Back to the top ↑</a>
+    </footer>
+    <script type="module" src="/src/app.js?v=20261210a"></script>
+  </body>
+</html>

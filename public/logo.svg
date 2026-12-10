@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Sigmoid population curve mark">
+  <rect width="160" height="160" rx="36" fill="#183b32"/>
+  <path d="M28 122c26 0 30-10 42-34 15-31 27-48 50-48 22 0 32 15 36 38" fill="none" stroke="#f4c56b" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="120" cy="40" r="8" fill="#bd624e"/>
+  <circle cx="70" cy="88" r="6" fill="#fffdf8"/>
+  <circle cx="28" cy="122" r="6" fill="#fffdf8"/>
+</svg>
